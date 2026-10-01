@@ -1,0 +1,19 @@
+Package: cloningipwsimulation
+Type: Compendium
+Title: Simulation Code for Compatibility Models in Clone-Censor-Weighting
+Version: 1.0.0
+Authors@R: person("Geonwoo", "Kim", role = c("aut", "cre"),
+                  comment = c(ORCID = "0009-0001-6132-7010"))
+Description: Research compendium for the simulation study "Compatibility-model
+    structure and strategy-specific risk bias in clone-censor-weighting". The scripts
+    generate the simulated cohorts, fit the compatibility models, compute the
+    intervention-risk references and produce the numerical tables and figures. The code
+    is run from the repository root with 'Rscript reproduce.R'; it is not installed as
+    a package.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.3.0)
+Imports: data.table, sandwich, jsonlite, ggplot2, patchwork, ragg, systemfonts, scales,
+    parallel, grid
+Suggests: Rcpp, RcppEigen, svglite, officer, flextable
+SystemRequirements: C++ compiler (optional, for the compiled logistic solver)
