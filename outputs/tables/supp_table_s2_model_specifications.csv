@@ -1,5 +1,0 @@
-model_spec,interpretation,manuscript_warning
-rich_aligned,Rich measured-history model aligned with the observed deviation process; not an oracle true model,"Describe as rich/aligned, not simply correct"
-omit_ltv,Omits current time-varying prognosis,Sensitivity to omitted time-varying prognosis
-baseline_only,Includes baseline covariates but no time-varying prognosis or grace-compatibility history,Sensitivity to baseline-only nuisance adjustment
-minimal,Includes only time and assigned strategy; approximates little or no adjustment for informative deviation,Stability of weights does not imply validity
