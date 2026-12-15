@@ -120,6 +120,8 @@ into the CSV files above.
 
 ## Data
 
+Some simulation outputs are provided as ZIP archives to reduce file sizes. Before running the reproduction scripts, extract the archives into their corresponding directories, preserving the original file names and directory structure.
+
 `data/original_raw_smmr.csv` holds the replicate-level estimates of the original grid
 (24,000 rows): 500 cohorts of 50,000 individuals for each switching coefficient (0, 0.4,
 0.8) and model specification (`rich_aligned`, `omit_ltv`, `baseline_only`, `minimal`), for
